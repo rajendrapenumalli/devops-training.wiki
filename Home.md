@@ -1,1 +1,4 @@
-Welcome to the devops-training wiki!
+* git
+* maven
+* jenkins
+
