@@ -1,5 +1,14 @@
 ### Jenkins_setup
 
+### Install Jdk 8 
+```
+sudo apt-get install software-properties-common && \
+sudo add-apt-repository ppa:webupd8team/java -y &&\
+sudo apt update && \
+sudo apt-get install openjdk-8-jdk -y
+```
+
+
 ### * Ubuntu with root user:
 ```
   https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu:
