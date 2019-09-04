@@ -19,8 +19,9 @@ sudo apt-get install openjdk-8-jdk -y
     sudo apt-get update &&\
     sudo apt-get install jenkins -y
 
-   Step 2 — Starting Jenkins
-     sudo service start jenkins
+   Step 2 — Check  Jenkins status
+     systemctl status jenkins
+
     
    Step3:   open the browser.
       http://hostname:8080
